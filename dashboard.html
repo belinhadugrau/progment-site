@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard & Comunidade - Progment</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar / Menu Lateral -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">
+                <i class="ph-fill ph-graduation-cap" style="color: var(--color-orange);"></i>
+                Prog<span>ment</span>
+            </a>
+        </div>
+        
+        <ul class="sidebar-menu">
+            <li class="menu-item active">
+                <a href="#"><i class="ph ph-squares-four"></i> Visão Geral</a>
+            </li>
+            <li class="menu-item">
+                <a href="#"><i class="ph ph-target"></i> Meu Plano</a>
+            </li>
+            <li class="menu-item">
+                <a href="#"><i class="ph ph-chart-line-up"></i> Desempenho</a>
+            </li>
+            <li class="menu-item highlight">
+                <a href="#"><i class="ph ph-users-three"></i> Comunidade</a>
+            </li>
+            <li class="menu-item">
+                <a href="#"><i class="ph ph-brain"></i> Modo Foco</a>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="ph ph-moon"></i>
+                <span>Modo Escuro</span>
+            </div>
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=João+Silva&background=02528A&color=fff" alt="User Avatar" class="avatar">
+                <div class="user-info">
+                    <p class="user-name">João Silva</p>
+                    <p class="user-level">Nível: Iniciante</p>
+                </div>
+            </div>
+            <a href="index.html" class="logout-btn"><i class="ph ph-sign-out"></i> Sair</a>
+        </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <header class="topbar">
+            <div class="search-bar">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Pesquisar na comunidade ou matérias...">
+            </div>
+            <div class="topbar-actions">
+                <button class="notification-btn"><i class="ph ph-bell"></i><span class="badge">3</span></button>
+                <a href="planos.html" class="btn btn-outline btn-sm">Upgrade</a>
+            </div>
+        </header>
+
+        <div class="dashboard-grid">
+            <!-- Esquerda: Resumo do Dashboard -->
+            <div class="dashboard-left">
+                <h1 class="page-title">Bem-vindo de volta, João! 👋</h1>
+                <p class="page-subtitle">Aqui está o seu progresso de hoje.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="ph ph-clock"></i></div>
+                        <div class="stat-info">
+                            <h3>2h 30m</h3>
+                            <p>Tempo de estudo</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="ph ph-check-circle"></i></div>
+                        <div class="stat-info">
+                            <h3>4/6</h3>
+                            <p>Tarefas concluídas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="next-task-card">
+                    <div class="task-header">
+                        <h3><i class="ph ph-target"></i> Próxima Meta</h3>
+                        <span class="tag tag-math">Matemática</span>
+                    </div>
+                    <p>Revisão: Funções de 1º Grau</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 60%;"></div>
+                    </div>
+                    <button class="btn btn-primary btn-sm mt-2">Iniciar Modo Foco</button>
+                </div>
+            </div>
+
+            <!-- Direita: Comunidade Interativa (O FOCO DA IDEIA) -->
+            <div class="dashboard-right">
+                <div class="community-header">
+                    <h2>Comunidade <i class="ph-fill ph-fire" style="color: var(--color-orange);"></i></h2>
+                    <p>Conecte-se com outros estudantes</p>
+                </div>
+
+                <!-- Criar Post -->
+                <div class="create-post-card">
+                    <img src="https://ui-avatars.com/api/?name=João+Silva&background=02528A&color=fff" alt="User Avatar" class="avatar-sm">
+                    <input type="text" id="post-input" placeholder="Compartilhe uma dúvida ou resumo..." class="post-input">
+                    <button id="btn-publish" class="btn btn-primary btn-sm"><i class="ph ph-paper-plane-right"></i></button>
+                </div>
+
+                <!-- Feed de Postagens -->
+                <div class="feed" id="community-feed">
+                    <!-- Post 1 -->
+                    <div class="post-card">
+                        <div class="post-header">
+                            <img src="https://ui-avatars.com/api/?name=Maria+Oliveira&background=F78A3A&color=fff" alt="User" class="avatar-sm">
+                            <div class="post-meta">
+                                <h4>Maria Oliveira</h4>
+                                <span>Há 2 horas • <span class="tag tag-bio">Biologia</span></span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>Alguém tem um bom macete para decorar as fases da mitose? Sempre confundo Anáfase com Telófase! 🧬</p>
+                        </div>
+                        <div class="post-actions">
+                            <button class="action-btn active"><i class="ph-fill ph-heart"></i> 12</button>
+                            <button class="action-btn"><i class="ph ph-chat-circle"></i> 4 Comentários</button>
+                            <button class="action-btn"><i class="ph ph-bookmark-simple"></i> Salvar</button>
+                        </div>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="post-card">
+                        <div class="post-header">
+                            <img src="https://ui-avatars.com/api/?name=Carlos+Eduardo&background=333&color=fff" alt="User" class="avatar-sm">
+                            <div class="post-meta">
+                                <h4>Carlos Eduardo</h4>
+                                <span>Há 5 horas • <span class="tag tag-essay">Redação</span></span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>Acabei de disponibilizar meus modelos de redação coringa para o ENEM 2026. Usem com sabedoria! 📝✨</p>
+                            <div class="attachment-preview">
+                                <i class="ph ph-file-pdf"></i>
+                                <span>Modelos_Redacao_Nota1000.pdf</span>
+                            </div>
+                        </div>
+                        <div class="post-actions">
+                            <button class="action-btn"><i class="ph ph-heart"></i> 45</button>
+                            <button class="action-btn"><i class="ph ph-chat-circle"></i> 8 Comentários</button>
+                            <button class="action-btn"><i class="ph ph-bookmark-simple"></i> Salvar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Lógica simples do Dark Mode para demonstração
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-theme');
+            const icon = themeToggle.querySelector('i');
+            const text = themeToggle.querySelector('span');
+            
+            if(body.classList.contains('dark-theme')) {
+                icon.classList.remove('ph-moon');
+                icon.classList.add('ph-sun');
+                text.innerText = 'Modo Claro';
+            } else {
+                icon.classList.remove('ph-sun');
+                icon.classList.add('ph-moon');
+                text.innerText = 'Modo Escuro';
+            }
+        });
+    </script>
+    <script src="community.js"></script>
+</body>
+</html>
